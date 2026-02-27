@@ -1,0 +1,39 @@
+[package]
+name = "media-dl"
+version = "0.1.0"
+edition = "2021"
+authors = ["media-dl"]
+description = "High-performance YouTube/media downloader CLI"
+license = "MIT"
+
+[[bin]]
+name = "media-dl"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+indicatif = { version = "0.17", features = ["tokio"] }
+reqwest = { version = "0.12", features = ["stream", "json"] }
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rayon = "1"
+futures = "0.3"
+tokio-util = { version = "0.7", features = ["io"] }
+once_cell = "1"
+regex = "1"
+sanitize-filename = "0.5"
+chrono = "0.4"
+colored = "2"
+dirs = "5"
+bytes = "1"
+thiserror = "1"
+which = "6"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

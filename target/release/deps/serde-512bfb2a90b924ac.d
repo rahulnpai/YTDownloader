@@ -1,0 +1,14 @@
+/home/senpai/claudeProjects/YTDownloader/media-dl/target/release/deps/serde-512bfb2a90b924ac.d: /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/senpai/claudeProjects/YTDownloader/media-dl/target/release/build/serde-d81d9f016f44e233/out/private.rs
+
+/home/senpai/claudeProjects/YTDownloader/media-dl/target/release/deps/libserde-512bfb2a90b924ac.rlib: /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/senpai/claudeProjects/YTDownloader/media-dl/target/release/build/serde-d81d9f016f44e233/out/private.rs
+
+/home/senpai/claudeProjects/YTDownloader/media-dl/target/release/deps/libserde-512bfb2a90b924ac.rmeta: /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/senpai/claudeProjects/YTDownloader/media-dl/target/release/build/serde-d81d9f016f44e233/out/private.rs
+
+/home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/senpai/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/senpai/claudeProjects/YTDownloader/media-dl/target/release/build/serde-d81d9f016f44e233/out/private.rs:
+
+# env-dep:OUT_DIR=/home/senpai/claudeProjects/YTDownloader/media-dl/target/release/build/serde-d81d9f016f44e233/out
